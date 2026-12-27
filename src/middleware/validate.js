@@ -1,4 +1,3 @@
-// Works with any validator that returns { errors, data }.
 function validate(validator, options) {
   return (req, res, next) => {
     const { errors, data } = validator(req.body ?? {}, options);

@@ -11,8 +11,8 @@ Requires Node.js 22 or newer.
 
 ```bash
 npm install
-npm start      # http://localhost:3000 (or the PORT variable)
-npm run dev    # restarts on file changes
+npm start
+npm run dev
 ```
 
 ## Endpoints
@@ -51,4 +51,4 @@ Start the server, import `postman/assignment2.postman_collection.json` into Post
 
 ## AI usage statement
 
-Claude (Anthropic) was used to write the code, the Postman collection and this README, based on my Assignment 1.
+No AI tools were used

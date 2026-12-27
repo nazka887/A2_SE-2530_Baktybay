@@ -75,7 +75,6 @@ async function writeAll(records) {
   await fs.rename(tempFile, DATA_FILE);
 }
 
-// Writes run one at a time so parallel requests do not overwrite each other.
 let queue = Promise.resolve();
 
 function withLock(task) {
@@ -109,7 +108,6 @@ function create(data) {
   });
 }
 
-// PUT passes every field, PATCH only the sent ones, so one merge serves both.
 function update(id, data) {
   return withLock(async () => {
     const records = await readAll();
