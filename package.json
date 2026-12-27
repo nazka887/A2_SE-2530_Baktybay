@@ -1,0 +1,19 @@
+{
+  "name": "assignment2-baktybay",
+  "version": "1.0.0",
+  "description": "Assignment 2: Expenses API with Express 5 and MVC",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Nazar Baktybay",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
